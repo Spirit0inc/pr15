@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Медитация</string>
+    <string name="hello">ПРИВЕТ</string>
+    <string name="enjoy">Наслаждайся отборочными.</string>
+    <string name="be_careful">Будь внимателен.</string>
+    <string name="do_well">Делай хорошо.</string>
+    <string name="sign_in">Войти в аккаунт</string>
+    <string name="no_account">Еще нет аккаунта? Зарегистрируйтесь</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="fill_fields">Заполните все поля!</string>
+    <string name="invalid_email">Введите корректный Email!</string>
+    <string name="welcome_back">С возвращением, %s!</string>
+    <string name="how_feel">Каким ты себя ощущаешь сегодня?</string>
+</resources>
